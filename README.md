@@ -22,6 +22,8 @@ Tip:
 
 - **🟠 Euclid**: Invalid input, missing IDs, unsupported formats, and other routine errors.
 
+- **🟣 Contingent**: Errors that behave like **🟠 Euclid** classification if caught but behave like a **🔴 Keter** if not.
+
 - **⚫ Decommissioned**: Retired error entries; no longer active in the current error system
 
 # ⚠️ Errors ⚠️
